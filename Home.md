@@ -563,10 +563,14 @@ public OnGameModeInit()
 (const host[], const user[], const password[], const database[], MySQLOpt:option_id = MySQLOpt:0)
 ```
 `const host[]`	IP or hostname of the MySQL server.
+<br/>
 `const user[]`	Username of the account you want to connect to.
+<br/>
 `const password[]`	Password of the account you want to connect to.
+<br/>
 `const database[]`	Name of the database you want to connect to.
-`MySQLOpt:option_id`	MySQL connection options instance, see [mysql_init_options](#mysql_init_options)() and [mysql_set_option](#mysql_set_option)() (optional).
+<br/>
+`MySQLOpt:option_id`	MySQL connection options instance, see [mysql_init_options](#mysql_init_options) and [mysql_set_option](#mysql_set_option)(optional).
 
 **Return Values:**
 >Connection handle or MYSQL_INVALID_HANDLE on error.
