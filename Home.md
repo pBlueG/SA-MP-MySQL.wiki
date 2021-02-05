@@ -1454,7 +1454,7 @@ printf("The very first value in the current result set is '%s'.", dest);
 <br/>
 `column_idx`	The column index (starts at '0').
 <br/>
-`&destination The variable to store the number into.
+`&destination` The variable to store the number into.
 
 **Return Values:**
 >1 on success, 0 on failure.
